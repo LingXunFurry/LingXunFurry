@@ -144,13 +144,6 @@
   <img width="65%" src="https://streak-stats.demolab.com/?user=LingXunFurry&hide_border=true&background=1B263B&ring=E5BC65&fire=E5BC65&currStreakLabel=E5BC65&sideLabels=8EADC7&currStreakNum=E8EDF5&sideNums=E8EDF5&dates=8EADC7&border_radius=10" alt="GitHub Streak" />
 </div>
 
-<!-- GitHub 活动趋势图 -->
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=LingXunFurry&bg_color=1B263B&color=E5BC65&line=8EADC7&point=E5BC65&hide_border=true&area=true" alt="Cabin Activity Graph" />
-</div>
-
-
 <!--
 可选：自动更新的贡献动画
 完成 GitHub Actions 配置后，取消下方图片代码的注释。
