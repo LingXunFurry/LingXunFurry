@@ -141,7 +141,7 @@
 <!-- GitHub 连续贡献记录 -->
 
 <div align="center">
-  <img width="80%" src="https://streak-stats.demolab.com/?user=LingXunFurry&hide_border=true&background=1B263B&ring=E5BC65&fire=E5BC65&currStreakLabel=E5BC65&sideLabels=8EADC7&currStreakNum=E8EDF5&sideNums=E8EDF5&dates=8EADC7&border_radius=10" alt="GitHub Streak" />
+  <img width="65%" src="https://streak-stats.demolab.com/?user=LingXunFurry&hide_border=true&background=1B263B&ring=E5BC65&fire=E5BC65&currStreakLabel=E5BC65&sideLabels=8EADC7&currStreakNum=E8EDF5&sideNums=E8EDF5&dates=8EADC7&border_radius=10" alt="GitHub Streak" />
 </div>
 
 <!-- GitHub 活动趋势图 -->
