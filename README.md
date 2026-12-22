@@ -147,8 +147,9 @@
 <!-- GitHub 活动趋势图 -->
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=LingXunFurry&bg_color=1B263B&color=E5BC65&line=8EADC7&point=E5BC65&area=true&area_color=526D89&hide_border=true&radius=10&custom_title=Cabin%20Activity" alt="Cabin Activity Graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=LingXunFurry&bg_color=1B263B&color=E5BC65&line=8EADC7&point=E5BC65&hide_border=true&area=true" alt="Cabin Activity Graph" />
 </div>
+
 
 <!--
 可选：自动更新的贡献动画
