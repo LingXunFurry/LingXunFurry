@@ -1,8 +1,16 @@
 # 🍃 凌巽的小屋 · Lingxun's Cabin
 
+<div align="center">
+  <img src="./header.png" width="100%" alt="凌巽的小屋 · Lingxun's Cabin" />
+</div>
+
+<div align="center">
+
 **简体中文** | [English](./README_EN.md)
 
 *夜深了，屋里的灯还亮着。*
+
+</div>
 
 欢迎来到凌巽的小屋！
 
@@ -45,15 +53,24 @@
 
 **学习与开发**
 
-`C / C++` `Python` `Web` `SQL`
+![C](https://img.shields.io/badge/C-526D89?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-526D89?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-526D89?style=for-the-badge&logo=python&logoColor=white)
+![Web](https://img.shields.io/badge/Web-526D89?style=for-the-badge&logo=html5&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-526D89?style=for-the-badge&logo=sqlite&logoColor=white)
 
 **工程实践**
 
-`Git` `GitHub Actions` `CI/CD` `Linux`
+![Git](https://img.shields.io/badge/Git-253B59?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-253B59?style=for-the-badge&logo=githubactions&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-253B59?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-253B59?style=for-the-badge&logo=linux&logoColor=white)
 
 **探索与实验**
 
-`LLM` `AI Agents` `AI-assisted Development`
+![LLM](https://img.shields.io/badge/LLM-E5BC65?style=for-the-badge&logoColor=1B263B)
+![AI Agents](https://img.shields.io/badge/AI_Agents-E5BC65?style=for-the-badge&logoColor=1B263B)
+![AI-assisted Development](https://img.shields.io/badge/AI--assisted_Development-E5BC65?style=for-the-badge&logoColor=1B263B)
 
 工具箱里的东西还在不断增加，有些已经用得顺手，有些还需要翻翻说明书。
 
@@ -114,13 +131,33 @@
 
 ## 📊 小屋的活动记录 · Activity
 
-<!-- GitHub 统计卡片 -->
+<!-- GitHub 统计卡片与常用编程语言 -->
 
-<!-- 常用编程语言 -->
+<div align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=LingXunFurry&show_icons=true&include_all_commits=true&hide_border=true&bg_color=1B263B&title_color=E5BC65&text_color=E8EDF5&icon_color=8EADC7&border_radius=10" alt="GitHub Stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LingXunFurry&layout=compact&langs_count=8&hide_border=true&bg_color=1B263B&title_color=E5BC65&text_color=E8EDF5&border_radius=10" alt="Top Languages" />
+</div>
 
-<!-- GitHub 贡献记录 -->
+<!-- GitHub 连续贡献记录 -->
 
-<!-- 可选：自动更新的贡献动画 -->
+<div align="center">
+  <img width="80%" src="https://streak-stats.demolab.com/?user=LingXunFurry&hide_border=true&background=1B263B&ring=E5BC65&fire=E5BC65&currStreakLabel=E5BC65&sideLabels=8EADC7&currStreakNum=E8EDF5&sideNums=E8EDF5&dates=8EADC7&border_radius=10" alt="GitHub Streak" />
+</div>
+
+<!-- GitHub 活动趋势图 -->
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=LingXunFurry&bg_color=1B263B&color=E5BC65&line=8EADC7&point=E5BC65&area=true&area_color=526D89&hide_border=true&radius=10&custom_title=Cabin%20Activity" alt="Cabin Activity Graph" />
+</div>
+
+<!--
+可选：自动更新的贡献动画
+完成 GitHub Actions 配置后，取消下方图片代码的注释。
+
+<div align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/LingXunFurry/LingXunFurry/output/github-contribution-grid-snake.svg" alt="Contribution Animation" />
+</div>
+-->
 
 ---
 
