@@ -134,26 +134,37 @@
 <!-- GitHub 统计卡片与常用编程语言 -->
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=LingXunFurry&show_icons=true&include_all_commits=true&hide_border=true&bg_color=1B263B&title_color=E5BC65&text_color=E8EDF5&icon_color=8EADC7&border_radius=10" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LingXunFurry&layout=compact&langs_count=8&hide_border=true&bg_color=1B263B&title_color=E5BC65&text_color=E8EDF5&border_radius=10" alt="Top Languages" />
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api?username=LingXunFurry&show_icons=true&include_all_commits=true&hide_border=true&bg_color=1B263B&title_color=E5BC65&text_color=E8EDF5&icon_color=8EADC7&border_radius=10&card_width=350"
+    alt="GitHub Stats"
+  />
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=LingXunFurry&layout=compact&langs_count=6&hide_border=true&bg_color=1B263B&title_color=E5BC65&text_color=E8EDF5&border_radius=10&card_width=350"
+    alt="Top Languages"
+  />
 </div>
 
 <!-- GitHub 连续贡献记录 -->
 
 <div align="center">
-  <img width="65%" src="https://streak-stats.demolab.com/?user=LingXunFurry&hide_border=true&background=1B263B&ring=E5BC65&fire=E5BC65&currStreakLabel=E5BC65&sideLabels=8EADC7&currStreakNum=E8EDF5&sideNums=E8EDF5&dates=8EADC7&border_radius=10" alt="GitHub Streak" />
+  <img
+    width="90%"
+    src="https://streak-stats.demolab.com/?user=LingXunFurry&hide_border=true&background=1B263B&ring=E5BC65&fire=E5BC65&currStreakLabel=E5BC65&sideLabels=8EADC7&currStreakNum=E8EDF5&sideNums=E8EDF5&dates=8EADC7&border_radius=10&card_width=700&card_height=150"
+    alt="GitHub Streak"
+  />
 </div>
 
 <!-- GitHub 自动更新的贡献动画 -->
 
 <div align="center">
   <img
-    width="100%"
+    width="90%"
     src="https://raw.githubusercontent.com/LingXunFurry/LingXunFurry/output/github-contribution-grid-snake.svg"
     alt="Cabin Contribution Animation"
   />
 </div>
-
 
 ---
 
