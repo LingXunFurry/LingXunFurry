@@ -135,12 +135,12 @@
 
 <div align="center">
   <img
-    height="165"
+    height="225"
     src="https://github-readme-stats.vercel.app/api?username=LingXunFurry&show_icons=true&include_all_commits=true&hide_border=true&bg_color=1B263B&title_color=E5BC65&text_color=E8EDF5&icon_color=8EADC7&border_radius=10"
     alt="GitHub Stats"
   />
   <img
-    height="165"
+    height="225"
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=LingXunFurry&layout=compact&langs_count=8&hide_border=true&bg_color=1B263B&title_color=E5BC65&text_color=E8EDF5&border_radius=10"
     alt="Top Languages"
   />
