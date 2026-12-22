@@ -144,14 +144,16 @@
   <img width="65%" src="https://streak-stats.demolab.com/?user=LingXunFurry&hide_border=true&background=1B263B&ring=E5BC65&fire=E5BC65&currStreakLabel=E5BC65&sideLabels=8EADC7&currStreakNum=E8EDF5&sideNums=E8EDF5&dates=8EADC7&border_radius=10" alt="GitHub Streak" />
 </div>
 
-<!--
-可选：自动更新的贡献动画
-完成 GitHub Actions 配置后，取消下方图片代码的注释。
+<!-- GitHub 自动更新的贡献动画 -->
 
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/LingXunFurry/LingXunFurry/output/github-contribution-grid-snake.svg" alt="Contribution Animation" />
+  <img
+    width="100%"
+    src="https://raw.githubusercontent.com/LingXunFurry/LingXunFurry/output/github-contribution-grid-snake.svg"
+    alt="Cabin Contribution Animation"
+  />
 </div>
--->
+
 
 ---
 
